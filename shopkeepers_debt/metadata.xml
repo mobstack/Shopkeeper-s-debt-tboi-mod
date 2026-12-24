@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Shopkeeper's Debt</name>
+    <directory>shopkeepers_debt</directory>
+    <id>3862440702</id>
+    <description>[h1]Shopkeeper's Debt[/h1]
+Can't afford it? Take it anyway.
+
+[h2]How it works[/h2]
+[list]
+[*][b]Borrow:[/b] keep pushing into a shop item you can't afford for about a second. It's yours, and its price goes on your tab.
+[*][b]Interest:[/b] your debt grows 15% every floor.
+[*][b]Pay it back:[/b] push into any shopkeeper to hand over coins.
+[/list]
+
+[h2]Don't wait too long[/h2]
+[list]
+[*][b]15+ debt:[/b] shopkeepers throw coins at you.
+[*][b]30+ debt:[/b] spread shots, and hired muscle waiting in the shop.
+[*][b]45+ debt:[/b] no more credit, and the [b]Debt Collector[/b] is sent after you.
+[/list]
+He's a full boss who follows you from room to room. Run and he keeps coming. Every hit he lands seizes your coins. Beat him and your debt is wiped, with a free item on top. Borrow your way into trouble again and he comes back tougher.
+
+For Repentance and Repentance+. All balance numbers can be edited at the top of main.lua.</description>
+    <version>1.2</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Enemies"/>
+    <tag id="Bosses"/>
+</metadata>

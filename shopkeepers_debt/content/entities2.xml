@@ -1,0 +1,9 @@
+<entities anm2root="gfx/" version="5">
+  <entity name="Debt Collector" id="741" variant="0" anm2path="debt_collector.anm2"
+    baseHP="450" stageHP="70" boss="1" champion="0"
+    collisionDamage="1" collisionMass="60" collisionRadius="24" numGridCollisionPoints="24"
+    friction="1" shadowSize="34" gridCollision="walls" shutdoors="false"
+    tags="nodelirium noreroll" bestiary="false">
+    <gibs amount="20" blood="1" bone="1" eye="1" gut="1" large="1"/>
+  </entity>
+</entities>
